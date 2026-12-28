@@ -4,11 +4,11 @@
 
 # Audio Studio
 
-**Record, edit, clean and transcribe audio — on your phone.**<br>
+**Your voice, at its best.** Record, edit, clean and transcribe audio — on your phone.<br>
 **سجّل وعدّل ونضّف صوتك وحوّله لنص — على موبايلك.**
 
 [![Latest version](https://img.shields.io/github/v/release/legend1-codeX/audio-studio-releases?label=version&color=c2410c)](https://github.com/legend1-codeX/audio-studio-releases/releases/latest)
-![Android 13+](https://img.shields.io/badge/Android-13%2B-3ddc84)
+![Android 11+](https://img.shields.io/badge/Android-11%2B-3ddc84)
 ![Arabic and English](https://img.shields.io/badge/language-العربية%20%7C%20English-0f766e)
 
 ### [⬇ Download the latest APK · حمّل آخر نسخة](https://github.com/legend1-codeX/audio-studio-releases/releases/latest)
@@ -43,15 +43,23 @@
 
 - Your audio is processed on the phone and is never uploaded.
 - No account, no ads, no tracking.
-- The internet is used only when you ask: downloading a speech or music model (once), and checking for updates.
+- The internet is used for two things only: downloading a speech or music model when you ask (once), and checking for updates when the app opens (you can turn this off in Settings).
 
 ## Install
 
 1. Download the APK from the [latest release](https://github.com/legend1-codeX/audio-studio-releases/releases/latest).
 2. Open it and allow installing from your browser when Android asks.
-3. Later updates: **Settings → Check for update** inside the app.
+3. Later updates: the app tells you when it opens, with everything that changed since your version.
 
-**Needs:** Android 13 or newer on a 64-bit ARM phone. About 30 MB; speech and music models are optional downloads (the largest is about 574 MB).
+## Requirements
+
+| | Minimum |
+|---|---|
+| Android | **11** or newer |
+| Processor | 64-bit ARM (arm64). 32-bit phones are not supported |
+| Storage | About 30 MB to download; speech and music models are optional extra downloads (the largest is about 574 MB) |
+
+The frosted-glass effect and the Dynamic theme need Android 12 or newer. Everything else works the same on Android 11.
 
 This is a young app tested on few devices. Keep a copy of important recordings, and [report problems here](https://github.com/legend1-codeX/audio-studio-releases/issues).
 
@@ -76,7 +84,7 @@ This is a young app tested on few devices. Keep a copy of important recordings, 
 
 **الخصوصية:** صوتك بيتعالج على الموبايل ومش بيترفع لأي مكان. من غير حساب ولا إعلانات ولا تتبع.
 
-**المطلوب:** أندرويد 13 أو أحدث (64-bit).
+**المطلوب:** أندرويد 11 أو أحدث (معالج 64-bit). تأثير الزجاج والثيم الديناميكي محتاجين أندرويد 12 أو أحدث.
 
 </div>
 

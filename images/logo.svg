@@ -1,4 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="18 18 72 72">
-  <rect x="18" y="18" width="72" height="72" rx="18" fill="#0F1216"/>
-  <path fill="none" stroke="#5EEAD4" stroke-width="5" stroke-linecap="round" d="M32 48v12M43 38v32M54 30v48M65 40v28M76 49v10"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 1024 1024">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1D2028"/><stop offset="1" stop-color="#0E0F12"/></linearGradient>
+<linearGradient id="o" gradientUnits="userSpaceOnUse" x1="0" y1="800" x2="0" y2="220"><stop offset="0" stop-color="#FF6A3D"/><stop offset="1" stop-color="#FFC24B"/></linearGradient>
+<radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FF7A45" stop-opacity="0.22"/><stop offset="1" stop-color="#FF7A45" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="128" height="128" fill="url(#bg)"/>
+
+<g stroke="url(#o)" stroke-width="82" stroke-linecap="round" fill="none">
+<path d="M242 640V730"/><path d="M377 480V730"/><path d="M512 270V590"/><path d="M647 480V730"/><path d="M782 640V730"/>
+</g>
 </svg>
