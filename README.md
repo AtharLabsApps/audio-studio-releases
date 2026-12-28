@@ -29,7 +29,7 @@
 | 📝 **Speech to text** | On-device transcription with Arabic, Egyptian, English and more; TXT, SRT and VTT |
 | 🎬 **Video** | Turns audio into an MP4 with a background and waveform |
 | 📦 **Formats** | WAV, FLAC, MP3, M4A, AAC, OGG, Opus, AIFF |
-| 🎨 **Look** | Six colour themes, dark and black modes, Arabic and English |
+| 🎨 **Look** | Frosted-glass look, six colour themes plus a Dynamic one that follows your phone, dark and black modes, Arabic and English |
 
 <div align="center">
 
@@ -68,7 +68,7 @@ This is a young app tested on few devices. Keep a copy of important recordings, 
 - 🎵 إزالة الموسيقى والإبقاء على الكلام.
 - 📝 تحويل الكلام لنص (منه المصري) وملفات ترجمة.
 - 🎬 تحويل الصوت لفيديو.
-- 🎨 ٦ ألوان ووضع ليلي، عربي وإنجليزي.
+- 🎨 ستايل زجاجي، ٦ ألوان وثيم ديناميكي بيتبع ألوان موبايلك، ووضع ليلي، عربي وإنجليزي.
 
 **الخصوصية:** صوتك بيتعالج على الموبايل ومش بيترفع لأي مكان. من غير حساب ولا إعلانات ولا تتبع.
 
