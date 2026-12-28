@@ -13,6 +13,8 @@
 
 ### [⬇ Download the latest APK · حمّل آخر نسخة](https://github.com/legend1-codeX/audio-studio-releases/releases/latest)
 
+**[💬 Join the community on Telegram · انضم لمجتمع تليجرام](https://t.me/Audio_Studio_App)** — suggest features and report problems.
+
 <img src="images/home-ar.jpg" width="200" alt="Home screen, Arabic, dark"> <img src="images/home.jpg" width="200" alt="Home screen"> <img src="images/editor.jpg" width="200" alt="Waveform editor"> <img src="images/enhance-ar.jpg" width="200" alt="Enhancement, Arabic">
 
 </div>
@@ -61,7 +63,7 @@
 
 The frosted-glass effect and the Dynamic theme need Android 12 or newer. Everything else works the same on Android 11.
 
-This is a young app tested on few devices. Keep a copy of important recordings, and [report problems here](https://github.com/legend1-codeX/audio-studio-releases/issues).
+This is a young app tested on few devices. Keep a copy of important recordings, and report problems on [Telegram](https://t.me/Audio_Studio_App) or [here](https://github.com/legend1-codeX/audio-studio-releases/issues).
 
 ---
 
@@ -83,6 +85,8 @@ This is a young app tested on few devices. Keep a copy of important recordings, 
 - 🎨 ستايل زجاجي، ٦ ألوان وثيم ديناميكي بيتبع ألوان موبايلك، ووضع ليلي، عربي وإنجليزي.
 
 **الخصوصية:** صوتك بيتعالج على الموبايل ومش بيترفع لأي مكان. من غير حساب ولا إعلانات ولا تتبع.
+
+**المجتمع:** [قناة تليجرام](https://t.me/Audio_Studio_App) للاقتراحات والإبلاغ عن العيوب.
 
 **المطلوب:** أندرويد 11 أو أحدث (معالج 64-bit). تأثير الزجاج والثيم الديناميكي محتاجين أندرويد 12 أو أحدث.
 
