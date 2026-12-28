@@ -22,7 +22,8 @@
 | | |
 |---|---|
 | 🎙️ **Recording** | Up to 96 kHz / 32-bit float, level meter and clipping warning, markers, teleprompter, keeps going with the screen off |
-| ✂️ **Editing** | Waveform editor with cut, copy, paste, trim, split, fades, speed, pitch, equalizer and undo |
+| 🗂️ **Versions** | Each recording is one card with all its versions, newest first, and what changed in each |
+| ✂️ **Editing** | Easy trim with two handles that plays every cut point, plus a waveform editor with cut, copy, paste, trim, split, fades, speed, pitch, equalizer and undo |
 | 🎚️ **Multitrack** | Several tracks with volume, pan and automatic ducking of background music |
 | ✨ **Enhancing** | AI noise removal, loudness balancing, presets and before/after comparison |
 | 🎵 **Music removal** | Keeps the speech and removes the music |
@@ -33,6 +34,7 @@
 
 <div align="center">
 
+<img src="images/trim.jpg" width="200" alt="Easy trim"> <img src="images/versions.jpg" width="200" alt="Versions of a recording">
 <img src="images/tools.jpg" width="200" alt="All tools"> <img src="images/record.jpg" width="200" alt="Recording"> <img src="images/video.jpg" width="200" alt="Video export"> <img src="images/themes.jpg" width="200" alt="Colour themes">
 
 </div>
@@ -62,6 +64,8 @@ This is a young app tested on few devices. Keep a copy of important recordings, 
 **Audio Studio** استوديو صوت كامل على الموبايل:
 
 - 🎙️ تسجيل بجودة عالية مع مؤشر مستوى وعلامات وملقّن.
+- 🗂️ كل تسجيل ونسخه في مكان واحد، ومكتوب جنب كل نسخة إيه اللي اتعدل.
+- ✂️ قص سهل بخطين تسحبهم وتسمع مكان القص فورًا.
 - ✂️ تعديل على شكل الموجة: قص ولصق وتقسيم وسرعة وإيكولايزر.
 - 🎚️ تعدد مسارات مع خفض الخلفية تلقائيًا تحت الكلام.
 - ✨ إزالة الضوضاء وضبط مستوى الصوت.
