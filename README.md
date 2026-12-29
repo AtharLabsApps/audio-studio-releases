@@ -23,15 +23,16 @@
 
 | | |
 |---|---|
-| 🎙️ **Recording** | Up to 96 kHz / 32-bit float, level meter and clipping warning, markers, teleprompter, keeps going with the screen off |
+| 🎙️ **Recording** | Up to 96 kHz / 32-bit float, level meter and clipping warning, markers, teleprompter, record over a file, keeps going with the screen off |
 | 🗂️ **Versions** | Each recording is one card with all its versions, newest first, and what changed in each |
-| ✂️ **Editing** | Easy trim with two handles that plays every cut point, plus a waveform editor with cut, copy, paste, trim, split, fades, speed, pitch, equalizer, one-tap normalize and undo |
+| ✂️ **Editing** | Easy trim with two handles that plays every cut point, plus a waveform editor with cut, copy, paste, trim, split, fades, speed, pitch, equalizer, one-tap normalize, loop a selection and undo |
 | 🎚️ **Multitrack** | Several tracks with volume, pan and automatic ducking of background music |
 | ✨ **Enhancing** | AI noise removal, loudness balancing, presets and before/after comparison |
 | 🎵 **Music removal** | Keeps the speech and removes the music |
 | 📝 **Speech to text** | On-device transcription with Arabic, Egyptian, English and more; TXT, SRT and VTT |
 | 🎬 **Video** | Turns audio into an MP4 with a background and waveform |
 | 📦 **Formats** | WAV, FLAC, MP3, M4A, AAC, OGG, Opus, AIFF |
+| 🔒 **Playback** | Play and pause from the notification and lock screen |
 | 🎨 **Look** | Frosted-glass look, six colour themes plus a Dynamic one that follows your phone, dark and black modes, Arabic and English |
 
 <div align="center">
@@ -73,15 +74,16 @@ This is a young app tested on few devices. Keep a copy of important recordings, 
 
 **Audio Studio** استوديو صوت كامل على الموبايل:
 
-- 🎙️ تسجيل بجودة عالية مع مؤشر مستوى وعلامات وملقّن.
+- 🎙️ تسجيل بجودة عالية مع مؤشر مستوى وعلامات وملقّن، وتسجيل فوق ملف.
 - 🗂️ كل تسجيل ونسخه في مكان واحد، ومكتوب جنب كل نسخة إيه اللي اتعدل.
 - ✂️ قص سهل بخطين تسحبهم وتسمع مكان القص فورًا.
-- ✂️ تعديل على شكل الموجة: قص ولصق وتقسيم وسرعة وإيكولايزر وظبط علو الصوت بلمسة.
+- ✂️ تعديل على شكل الموجة: قص ولصق وتقسيم وسرعة وإيكولايزر وظبط علو الصوت بلمسة، وتكرار الجزء المحدد.
 - 🎚️ تعدد مسارات مع خفض الخلفية تلقائيًا تحت الكلام.
 - ✨ إزالة الضوضاء وضبط مستوى الصوت.
 - 🎵 إزالة الموسيقى والإبقاء على الكلام.
 - 📝 تحويل الكلام لنص (منه المصري) وملفات ترجمة.
 - 🎬 تحويل الصوت لفيديو.
+- 🔒 تحكم في التشغيل من الإشعارات وشاشة القفل.
 - 🎨 ستايل زجاجي، ٦ ألوان وثيم ديناميكي بيتبع ألوان موبايلك، ووضع ليلي، عربي وإنجليزي.
 
 **الخصوصية:** صوتك بيتعالج على الموبايل ومش بيترفع لأي مكان. من غير حساب ولا إعلانات ولا تتبع.
