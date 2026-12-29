@@ -25,7 +25,7 @@
 |---|---|
 | 🎙️ **Recording** | Up to 96 kHz / 32-bit float, level meter and clipping warning, markers, teleprompter, keeps going with the screen off |
 | 🗂️ **Versions** | Each recording is one card with all its versions, newest first, and what changed in each |
-| ✂️ **Editing** | Easy trim with two handles that plays every cut point, plus a waveform editor with cut, copy, paste, trim, split, fades, speed, pitch, equalizer and undo |
+| ✂️ **Editing** | Easy trim with two handles that plays every cut point, plus a waveform editor with cut, copy, paste, trim, split, fades, speed, pitch, equalizer, one-tap normalize and undo |
 | 🎚️ **Multitrack** | Several tracks with volume, pan and automatic ducking of background music |
 | ✨ **Enhancing** | AI noise removal, loudness balancing, presets and before/after comparison |
 | 🎵 **Music removal** | Keeps the speech and removes the music |
@@ -76,7 +76,7 @@ This is a young app tested on few devices. Keep a copy of important recordings, 
 - 🎙️ تسجيل بجودة عالية مع مؤشر مستوى وعلامات وملقّن.
 - 🗂️ كل تسجيل ونسخه في مكان واحد، ومكتوب جنب كل نسخة إيه اللي اتعدل.
 - ✂️ قص سهل بخطين تسحبهم وتسمع مكان القص فورًا.
-- ✂️ تعديل على شكل الموجة: قص ولصق وتقسيم وسرعة وإيكولايزر.
+- ✂️ تعديل على شكل الموجة: قص ولصق وتقسيم وسرعة وإيكولايزر وظبط علو الصوت بلمسة.
 - 🎚️ تعدد مسارات مع خفض الخلفية تلقائيًا تحت الكلام.
 - ✨ إزالة الضوضاء وضبط مستوى الصوت.
 - 🎵 إزالة الموسيقى والإبقاء على الكلام.
