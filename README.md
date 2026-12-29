@@ -26,7 +26,7 @@
 | 🎙️ **Recording** | Up to 96 kHz / 32-bit float, level meter and clipping warning, markers, teleprompter, record over a file, keeps going with the screen off |
 | 🗂️ **Versions** | Each recording is one card with all its versions, newest first, and what changed in each |
 | ✂️ **Editing** | Easy trim with two handles that plays every cut point, plus a waveform editor with cut, copy, paste, trim, split, fades, speed, pitch, equalizer, one-tap normalize, loop a selection and undo |
-| 🎚️ **Multitrack** | Several tracks with volume, pan and automatic ducking of background music |
+| 🎚️ **Multitrack** | Several tracks with volume, pan, volume changes over time and automatic ducking of background music |
 | ✨ **Enhancing** | AI noise removal, loudness balancing, presets and before/after comparison |
 | 🎵 **Music removal** | Keeps the speech and removes the music |
 | 📝 **Speech to text** | On-device transcription with Arabic, Egyptian, English and more; TXT, SRT and VTT |
@@ -78,7 +78,7 @@ This is a young app tested on few devices. Keep a copy of important recordings, 
 - 🗂️ كل تسجيل ونسخه في مكان واحد، ومكتوب جنب كل نسخة إيه اللي اتعدل.
 - ✂️ قص سهل بخطين تسحبهم وتسمع مكان القص فورًا.
 - ✂️ تعديل على شكل الموجة: قص ولصق وتقسيم وسرعة وإيكولايزر وظبط علو الصوت بلمسة، وتكرار الجزء المحدد.
-- 🎚️ تعدد مسارات مع خفض الخلفية تلقائيًا تحت الكلام.
+- 🎚️ تعدد مسارات مع تغيير علو المسار مع الوقت، وخفض الخلفية تلقائيًا تحت الكلام.
 - ✨ إزالة الضوضاء وضبط مستوى الصوت.
 - 🎵 إزالة الموسيقى والإبقاء على الكلام.
 - 📝 تحويل الكلام لنص (منه المصري) وملفات ترجمة.
