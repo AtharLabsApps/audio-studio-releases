@@ -15,7 +15,7 @@
 
 **[💬 Join the community on Telegram · انضم لمجتمع تليجرام](https://t.me/Audio_Studio_App)** — suggest features and report problems.
 
-<img src="images/home-ar.jpg" width="200" alt="Home screen, Arabic, dark"> <img src="images/home.jpg" width="200" alt="Home screen"> <img src="images/editor.jpg" width="200" alt="Waveform editor"> <img src="images/enhance-ar.jpg" width="200" alt="Enhancement, Arabic">
+<img src="images/home-ar.jpg" width="200" alt="A recording and its versions, Arabic, dark"> <img src="images/home.jpg" width="200" alt="Home screen"> <img src="images/editor.jpg" width="200" alt="Waveform editor"> <img src="images/enhance-ar.jpg" width="200" alt="Enhancement, Arabic">
 
 </div>
 
@@ -23,15 +23,17 @@
 
 | | |
 |---|---|
-| 🎙️ **Recording** | Up to 96 kHz / 32-bit float, level meter and clipping warning, markers, teleprompter, record over a file, keeps going with the screen off |
+| 🎙️ **Recording** | Up to 96 kHz / 32-bit float, level meter and clipping warning, markers, teleprompter, record over a file, name it as soon as you stop, keeps going with the screen off |
 | 🗂️ **Versions** | Each recording is one card with all its versions, newest first, and what changed in each |
 | ✂️ **Editing** | Easy trim with two handles that plays every cut point, plus a waveform editor with cut, copy, paste, trim, split, fades, speed, pitch, equalizer, one-tap normalize, loop a selection and undo |
+| ⏸️ **Pauses** | Shortens silences in a calm, normal or fast pace, can make them even across the whole recording, and gives the start and end the same silence |
 | 🎚️ **Multitrack** | Several tracks with volume, pan, volume changes over time and automatic ducking of background music |
 | ✨ **Enhancing** | AI noise removal, loudness balancing, presets and before/after comparison |
 | 🎵 **Music removal** | Keeps the speech and removes the music |
 | 📝 **Speech to text** | On-device transcription with Arabic, Egyptian, English and more; TXT, SRT and VTT |
 | 🎬 **Video** | Turns audio into an MP4 with a background and waveform |
-| 📦 **Formats** | WAV, FLAC, MP3, M4A, AAC, OGG, Opus, AIFF |
+| 📦 **Formats** | WAV, FLAC, MP3, M4A, AAC, OGG, Opus, AIFF. Name the file on export, and each format is explained with a recommended one |
+| 💡 **Help** | Press and hold any button to see what it does |
 | 🔒 **Playback** | Play and pause from the notification and lock screen |
 | 🎨 **Look** | Frosted-glass look, six colour themes plus a Dynamic one that follows your phone, dark and black modes, Arabic and English |
 
@@ -78,6 +80,9 @@ This is a young app tested on few devices. Keep a copy of important recordings, 
 - 🗂️ كل تسجيل ونسخه في مكان واحد، ومكتوب جنب كل نسخة إيه اللي اتعدل.
 - ✂️ قص سهل بخطين تسحبهم وتسمع مكان القص فورًا.
 - ✂️ تعديل على شكل الموجة: قص ولصق وتقسيم وسرعة وإيكولايزر وظبط علو الصوت بلمسة، وتكرار الجزء المحدد.
+- ⏸️ ضبط السكتات بإيقاع هادي أو طبيعي أو سريع، وتوازنها طول التسجيل، والبداية والنهاية قد بعض.
+- 💾 تسمية الملف بعد التسجيل وعند التصدير، مع شرح كل صيغة وترشيح الأنسب.
+- 💡 اضغط مطوّلًا على أي زرار يظهر لك شرحه.
 - 🎚️ تعدد مسارات مع تغيير علو المسار مع الوقت، وخفض الخلفية تلقائيًا تحت الكلام.
 - ✨ إزالة الضوضاء وضبط مستوى الصوت.
 - 🎵 إزالة الموسيقى والإبقاء على الكلام.
