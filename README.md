@@ -13,6 +13,8 @@
 
 ### [⬇ Download the latest APK · حمّل آخر نسخة](https://github.com/legend1-codeX/audio-studio-releases/releases/latest)
 
+**[❤️ Support the project · ادعم المشروع](#support)** &nbsp;·&nbsp; **[✉️ Contact · تواصل](#contact)**
+
 **[💬 Join the community on Telegram · انضم لمجتمع تليجرام](https://t.me/Audio_Studio_App)** — suggest features and report problems.
 
 <img src="images/home-ar.jpg" width="200" alt="A recording and its versions, Arabic, dark"> <img src="images/home.jpg" width="200" alt="Home screen"> <img src="images/editor.jpg" width="200" alt="Waveform editor"> <img src="images/enhance-ar.jpg" width="200" alt="Enhancement, Arabic">
@@ -26,9 +28,10 @@
 | 🎙️ **Recording** | Up to 96 kHz / 32-bit float, level meter and clipping warning, markers, teleprompter, record over a file, name it as soon as you stop, keeps going with the screen off |
 | 🗂️ **Versions** | Each recording is one card with all its versions, newest first, and what changed in each |
 | ✂️ **Editing** | Easy trim with two handles that plays every cut point, plus a waveform editor with cut, copy, paste, trim, split, fades, speed, pitch, equalizer, one-tap normalize, loop a selection and undo |
-| ⏸️ **Pauses** | Shortens silences in a calm, normal or fast pace, can make them even across the whole recording, and gives the start and end the same silence |
+| ⏸️ **Even out silences** | One tap replaces the silence at the start, at the end and between phrases with equal, clean silence, at a calm, moderate or fast pace |
+| ⬜ **Insert silence** | Clean silence at the cursor, as long as you choose |
 | 🎚️ **Multitrack** | Several tracks with volume, pan, volume changes over time and automatic ducking of background music |
-| ✨ **Enhancing** | AI noise removal, loudness balancing, presets and before/after comparison |
+| ✨ **Enhancing** | AI noise removal, loudness balancing, presets including **Maximum** (everything together for a clean, deep voice) and before/after comparison |
 | 🎵 **Music removal** | Keeps the speech and removes the music |
 | 📝 **Speech to text** | On-device transcription with Arabic, Egyptian, English and more; TXT, SRT and VTT |
 | 🎬 **Video** | Turns audio into an MP4 with a background and waveform |
@@ -80,7 +83,9 @@ This is a young app tested on few devices. Keep a copy of important recordings, 
 - 🗂️ كل تسجيل ونسخه في مكان واحد، ومكتوب جنب كل نسخة إيه اللي اتعدل.
 - ✂️ قص سهل بخطين تسحبهم وتسمع مكان القص فورًا.
 - ✂️ تعديل على شكل الموجة: قص ولصق وتقسيم وسرعة وإيكولايزر وظبط علو الصوت بلمسة، وتكرار الجزء المحدد.
-- ⏸️ ضبط السكتات بإيقاع هادي أو طبيعي أو سريع، وتوازنها طول التسجيل، والبداية والنهاية قد بعض.
+- ⏸️ تحسين وتوحيد فترات الصمت بضغطة: صمت نظيف متساوي في البداية والنهاية وبين الجمل.
+- ⬜ إضافة صمت نظيف عند المؤشر بالمدة اللي تختارها.
+- 🚀 مود Maximum: كل التحسينات مع بعض لصوت نقي وعميق.
 - 💾 تسمية الملف بعد التسجيل وعند التصدير، مع شرح كل صيغة وترشيح الأنسب.
 - 💡 اضغط مطوّلًا على أي زرار يظهر لك شرحه.
 - 🎚️ تعدد مسارات مع تغيير علو المسار مع الوقت، وخفض الخلفية تلقائيًا تحت الكلام.
@@ -96,6 +101,30 @@ This is a young app tested on few devices. Keep a copy of important recordings, 
 **المجتمع:** [قناة تليجرام](https://t.me/Audio_Studio_App) للاقتراحات والإبلاغ عن العيوب.
 
 **المطلوب:** أندرويد 11 أو أحدث (معالج 64-bit). تأثير الزجاج والثيم الديناميكي محتاجين أندرويد 12 أو أحدث.
+
+</div>
+
+---
+
+<div align="center">
+
+<a id="support"></a>
+
+## ❤️ Support · ادعم المشروع
+
+Audio Studio is free and without ads. Your support keeps updates coming.<br>
+التطبيق مجاني ومن غير إعلانات، ودعمك بيخلي التحديثات مستمرة.
+
+[![InstaPay](https://img.shields.io/badge/Support_in_Egypt-InstaPay-c2410c?style=for-the-badge)](https://ipn.eg/S/islam_shawqi/instapay/6u3XCp)
+
+<sub>Support from outside Egypt is coming soon · الدعم من خارج مصر قريبًا</sub>
+
+---
+
+<a id="contact"></a>
+
+<sub><b>Contact · للتواصل</b></sub><br>
+<sub>✉️ <a href="mailto:islam_shawqi@outlook.com">islam_shawqi@outlook.com</a> &nbsp;·&nbsp; 📞 <a href="tel:+201069572532">00201069572532</a> &nbsp;·&nbsp; 🟢 <a href="https://wa.me/201159455001">WhatsApp 00201159455001</a> &nbsp;·&nbsp; 💬 <a href="https://t.me/Audio_Studio_App">Telegram</a></sub>
 
 </div>
 
