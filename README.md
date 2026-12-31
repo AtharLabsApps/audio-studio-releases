@@ -17,6 +17,8 @@
 
 **[💬 Join the community on Telegram · انضم لمجتمع تليجرام](https://t.me/Audio_Studio_App)** — suggest features and report problems.
 
+**[📘 Follow Athar Labs on Facebook · تابعنا على فيسبوك](https://facebook.com/AtharLabsApps)**
+
 <img src="images/home-ar.jpg" width="200" alt="A recording and its versions, Arabic, dark"> <img src="images/home.jpg" width="200" alt="Home screen"> <img src="images/editor.jpg" width="200" alt="Waveform editor"> <img src="images/enhance-ar.jpg" width="200" alt="Enhancement, Arabic">
 
 </div>
@@ -124,7 +126,7 @@ Audio Studio is free and without ads. Your support keeps updates coming.<br>
 <a id="contact"></a>
 
 <sub><b>Contact · للتواصل</b></sub><br>
-<sub>✉️ <a href="mailto:islam_shawqi@outlook.com">islam_shawqi@outlook.com</a> &nbsp;·&nbsp; 📞 <a href="tel:+201069572532">00201069572532</a> &nbsp;·&nbsp; 🟢 <a href="https://wa.me/201159455001">WhatsApp 00201159455001</a> &nbsp;·&nbsp; 💬 <a href="https://t.me/Audio_Studio_App">Telegram</a></sub>
+<sub>✉️ <a href="mailto:islam_shawqi@outlook.com">islam_shawqi@outlook.com</a> &nbsp;·&nbsp; 📞 <a href="tel:+201069572532">00201069572532</a> &nbsp;·&nbsp; 🟢 <a href="https://wa.me/201159455001">WhatsApp 00201159455001</a> &nbsp;·&nbsp; 💬 <a href="https://t.me/Audio_Studio_App">Telegram</a> &nbsp;·&nbsp; 📘 <a href="https://facebook.com/AtharLabsApps">Facebook</a></sub>
 
 </div>
 
