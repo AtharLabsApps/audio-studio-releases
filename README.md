@@ -7,11 +7,11 @@
 **Your voice, at its best.** Record, edit, clean and transcribe audio — on your phone.<br>
 **سجّل وعدّل ونضّف صوتك وحوّله لنص — على موبايلك.**
 
-[![Latest version](https://img.shields.io/github/v/release/legend1-codeX/audio-studio-releases?label=version&color=c2410c)](https://github.com/legend1-codeX/audio-studio-releases/releases/latest)
+[![Latest version](https://img.shields.io/github/v/release/AtharLabsApps/audio-studio-releases?label=version&color=c2410c)](https://github.com/AtharLabsApps/audio-studio-releases/releases/latest)
 ![Android 11+](https://img.shields.io/badge/Android-11%2B-3ddc84)
 ![Arabic and English](https://img.shields.io/badge/language-العربية%20%7C%20English-0f766e)
 
-### [⬇ Download the latest APK · حمّل آخر نسخة](https://github.com/legend1-codeX/audio-studio-releases/releases/latest)
+### [⬇ Download the latest APK · حمّل آخر نسخة](https://github.com/AtharLabsApps/audio-studio-releases/releases/latest)
 
 **[❤️ Support the project · ادعم المشروع](#support)** &nbsp;·&nbsp; **[✉️ Contact · تواصل](#contact)**
 
@@ -55,7 +55,7 @@
 
 ## Install
 
-1. Download the APK from the [latest release](https://github.com/legend1-codeX/audio-studio-releases/releases/latest).
+1. Download the APK from the [latest release](https://github.com/AtharLabsApps/audio-studio-releases/releases/latest).
 2. Open it and allow installing from your browser when Android asks.
 3. Later updates: the app tells you when it opens, with everything that changed since your version.
 
@@ -69,7 +69,7 @@
 
 The frosted-glass effect and the Dynamic theme need Android 12 or newer. Everything else works the same on Android 11.
 
-This is a young app tested on few devices. Keep a copy of important recordings, and report problems on [Telegram](https://t.me/Audio_Studio_App) or [here](https://github.com/legend1-codeX/audio-studio-releases/issues).
+This is a young app tested on few devices. Keep a copy of important recordings, and report problems on [Telegram](https://t.me/Audio_Studio_App) or [here](https://github.com/AtharLabsApps/audio-studio-releases/issues).
 
 ---
 
