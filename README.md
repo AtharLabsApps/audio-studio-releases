@@ -13,11 +13,13 @@
 
 ### [⬇ Download the latest APK · حمّل آخر نسخة](https://github.com/AtharLabsApps/audio-studio-releases/releases/latest)
 
-**[❤️ Support the project · ادعم المشروع](#support)** &nbsp;·&nbsp; **[✉️ Contact · تواصل](#contact)**
+**[❤️ Support the project · ادعم المشروع](#support)**
 
-**[💬 Join the community on Telegram · انضم لمجتمع تليجرام](https://t.me/Audio_Studio_App)** — suggest features and report problems.
-
-**[📘 Follow Athar Labs on Facebook · تابعنا على فيسبوك](https://facebook.com/AtharLabsApps)**
+<a href="https://t.me/Audio_Studio_App"><img src="https://img.shields.io/badge/-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" height="34" alt="Telegram" title="Telegram"></a>
+<a href="https://facebook.com/AtharLabsApps"><img src="https://img.shields.io/badge/-0866FF?style=for-the-badge&logo=facebook&logoColor=white" height="34" alt="Facebook" title="Facebook"></a>
+<a href="https://wa.me/201159455001"><img src="https://img.shields.io/badge/-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" height="34" alt="WhatsApp" title="WhatsApp"></a>
+<a href="mailto:islam_shawqi@outlook.com"><img src="https://img.shields.io/badge/-C2410C?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0zIDVoMThhMSAxIDAgMCAxIDEgMXYxMmExIDEgMCAwIDEtMSAxSDNhMSAxIDAgMCAxLTEtMVY2YTEgMSAwIDAgMSAxLTF6bTkgOEw0IDcuNlYxN2gxNlY3LjZ6bTAtMi4yTDE4LjggN0g1LjJ6Ii8%2BPC9zdmc%2B&logoColor=white" height="34" alt="Email" title="Email"></a>
+<a href="tel:+201069572532"><img src="https://img.shields.io/badge/-475569?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik02LjYgMTAuOGExNS4xIDE1LjEgMCAwIDAgNi42IDYuNmwyLjItMi4yYTEgMSAwIDAgMSAxLS4yNSAxMS40IDExLjQgMCAwIDAgMy42LjU4IDEgMSAwIDAgMSAxIDFWMjBhMSAxIDAgMCAxLTEgMUExNyAxNyAwIDAgMSAzIDRhMSAxIDAgMCAxIDEtMWgzLjVhMSAxIDAgMCAxIDEgMWMwIDEuMjUuMiAyLjQ1LjU3IDMuNTdhMSAxIDAgMCAxLS4yNSAxeiIvPjwvc3ZnPg%3D%3D&logoColor=white" height="34" alt="Phone" title="Phone"></a>
 
 <img src="images/home-ar.jpg" width="200" alt="A recording and its versions, Arabic, dark"> <img src="images/home.jpg" width="200" alt="Home screen"> <img src="images/editor.jpg" width="200" alt="Waveform editor"> <img src="images/enhance-ar.jpg" width="200" alt="Enhancement, Arabic">
 
@@ -27,9 +29,9 @@
 
 | | |
 |---|---|
-| 🎙️ **Recording** | Up to 96 kHz / 32-bit float, level meter and clipping warning, markers, teleprompter, record over a file, name it as soon as you stop, keeps going with the screen off |
+| 🎙️ **Recording** | Up to 96 kHz / 32-bit float, level meter and clipping warning, markers, 3 or 5 second countdown, record shortcut on the app icon, teleprompter, record over a file, name it as soon as you stop, keeps going with the screen off |
 | 🗂️ **Versions** | Each recording is one card with all its versions, newest first, and what changed in each |
-| ✂️ **Editing** | Easy trim with two handles that plays every cut point, plus a waveform editor with cut, copy, paste, trim, split, fades, speed, pitch, equalizer, one-tap normalize, loop a selection and undo |
+| ✂️ **Editing** | Easy trim with two handles that plays every cut point, plus a waveform editor with cut, copy, paste, trim, split, mute a part, fades, speed, pitch, equalizer, one-tap normalize, loop a selection and undo |
 | ⏸️ **Even out silences** | One tap replaces the silence at the start, at the end and between phrases with equal, clean silence, at a calm, moderate or fast pace |
 | ⬜ **Insert silence** | Clean silence at the cursor, as long as you choose |
 | 🎚️ **Multitrack** | Several tracks with volume, pan, volume changes over time and automatic ducking of background music |
@@ -81,10 +83,10 @@ This is a young app tested on few devices. Keep a copy of important recordings, 
 
 **Audio Studio** استوديو صوت كامل على الموبايل:
 
-- 🎙️ تسجيل بجودة عالية مع مؤشر مستوى وعلامات وملقّن، وتسجيل فوق ملف.
+- 🎙️ تسجيل بجودة عالية مع مؤشر مستوى وعلامات وملقّن وعد تنازلي، وتسجيل فوق ملف.
 - 🗂️ كل تسجيل ونسخه في مكان واحد، ومكتوب جنب كل نسخة إيه اللي اتعدل.
 - ✂️ قص سهل بخطين تسحبهم وتسمع مكان القص فورًا.
-- ✂️ تعديل على شكل الموجة: قص ولصق وتقسيم وسرعة وإيكولايزر وظبط علو الصوت بلمسة، وتكرار الجزء المحدد.
+- ✂️ تعديل على شكل الموجة: قص ولصق وتقسيم وسرعة وإيكولايزر وظبط علو الصوت بلمسة، وكتم جزء، وتكرار الجزء المحدد.
 - ⏸️ تحسين وتوحيد فترات الصمت بضغطة: صمت نظيف متساوي في البداية والنهاية وبين الجمل.
 - ⬜ إضافة صمت نظيف عند المؤشر بالمدة اللي تختارها.
 - 🚀 مود Maximum: كل التحسينات مع بعض لصوت نقي وعميق.
@@ -125,12 +127,17 @@ Audio Studio is free and without ads. Your support keeps updates coming.<br>
 
 <a id="contact"></a>
 
-<sub><b>Contact · للتواصل</b></sub><br>
-<sub>✉️ <a href="mailto:islam_shawqi@outlook.com">islam_shawqi@outlook.com</a> &nbsp;·&nbsp; 📞 <a href="tel:+201069572532">00201069572532</a> &nbsp;·&nbsp; 🟢 <a href="https://wa.me/201159455001">WhatsApp 00201159455001</a> &nbsp;·&nbsp; 💬 <a href="https://t.me/Audio_Studio_App">Telegram</a> &nbsp;·&nbsp; 📘 <a href="https://facebook.com/AtharLabsApps">Facebook</a></sub>
+<sub><b>Contact · للتواصل</b></sub>
+
+<a href="https://t.me/Audio_Studio_App"><img src="https://img.shields.io/badge/-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" height="34" alt="Telegram" title="Telegram"></a>
+<a href="https://facebook.com/AtharLabsApps"><img src="https://img.shields.io/badge/-0866FF?style=for-the-badge&logo=facebook&logoColor=white" height="34" alt="Facebook" title="Facebook"></a>
+<a href="https://wa.me/201159455001"><img src="https://img.shields.io/badge/-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" height="34" alt="WhatsApp" title="WhatsApp"></a>
+<a href="mailto:islam_shawqi@outlook.com"><img src="https://img.shields.io/badge/-C2410C?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0zIDVoMThhMSAxIDAgMCAxIDEgMXYxMmExIDEgMCAwIDEtMSAxSDNhMSAxIDAgMCAxLTEtMVY2YTEgMSAwIDAgMSAxLTF6bTkgOEw0IDcuNlYxN2gxNlY3LjZ6bTAtMi4yTDE4LjggN0g1LjJ6Ii8%2BPC9zdmc%2B&logoColor=white" height="34" alt="Email" title="Email"></a>
+<a href="tel:+201069572532"><img src="https://img.shields.io/badge/-475569?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik02LjYgMTAuOGExNS4xIDE1LjEgMCAwIDAgNi42IDYuNmwyLjItMi4yYTEgMSAwIDAgMSAxLS4yNSAxMS40IDExLjQgMCAwIDAgMy42LjU4IDEgMSAwIDAgMSAxIDFWMjBhMSAxIDAgMCAxLTEgMUExNyAxNyAwIDAgMSAzIDRhMSAxIDAgMCAxIDEtMWgzLjVhMSAxIDAgMCAxIDEgMWMwIDEuMjUuMiAyLjQ1LjU3IDMuNTdhMSAxIDAgMCAxLS4yNSAxeiIvPjwvc3ZnPg%3D%3D&logoColor=white" height="34" alt="Phone" title="Phone"></a>
 
 </div>
 
 ---
 
-© Audio Studio. All rights reserved. The application's source code is not published.<br>
+© Athar Labs. All rights reserved. The application's source code is not published.<br>
 Open-source components it uses are listed in [THIRD_PARTY.md](THIRD_PARTY.md).
